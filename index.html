@@ -506,8 +506,8 @@ footer p{max-width:620px;margin:10px auto 0;color:#cfe5dc}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
   document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 
-  // hitung mundur (3 Jan 2027, 19.30 WIB)
-  var target=new Date('2027-01-03T19:30:00+07:00').getTime(),end=target+3*3600e3;
+  // hitung mundur (11 Jan 2027, 19.30 WIB)
+  var target=new Date('2027-01-11T19:30:00+07:00').getTime(),end=target+3*3600e3;
   function tick(){
     var n=Date.now(),d=target-n;
     if(d<=0){['cd','ch','cm','cs'].forEach(function(id){$('#'+id).textContent='0'});
